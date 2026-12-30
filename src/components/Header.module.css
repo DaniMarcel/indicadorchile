@@ -1,0 +1,129 @@
+.header {
+  background: var(--color-surface);
+  border-bottom: 2px solid var(--color-forest);
+}
+
+.topRule {
+  background: var(--color-forest);
+  color: var(--color-paper);
+  font-size: 0.76rem;
+  letter-spacing: 0.02em;
+}
+
+.topInner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding-block: 0.42rem;
+}
+
+.edition {
+  color: #dfe9e5;
+}
+
+.topLinks {
+  display: flex;
+  gap: 1rem;
+}
+
+.topLinks a {
+  color: #f3dcaf;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.topLinks a:hover {
+  text-decoration: underline;
+}
+
+.masthead {
+  padding-block: 0.9rem;
+}
+
+.brandRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem 1.5rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  text-decoration: none;
+  color: var(--color-ink);
+}
+
+.brandMark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.35rem;
+  height: 2.35rem;
+  background: var(--color-forest);
+  color: #f5dfae;
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 700;
+  border: 1px solid var(--color-gold);
+  border-radius: var(--radius-xs);
+  flex-shrink: 0;
+}
+
+.brandText {
+  display: flex;
+  flex-direction: column;
+}
+
+.brandTitle {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.05;
+  color: var(--color-forest-dark);
+}
+
+.brandSub {
+  font-size: 0.74rem;
+  color: var(--color-ink-muted);
+  letter-spacing: 0.02em;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.95rem;
+}
+
+.navLink {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-ink);
+  text-decoration: none;
+  padding-block: 0.25rem;
+  border-bottom: 2px solid transparent;
+}
+
+.navLink:hover {
+  color: var(--color-forest);
+  border-bottom-color: var(--color-gold);
+}
+
+@media (max-width: 720px) {
+  .edition {
+    display: none;
+  }
+
+  .nav {
+    gap: 0.3rem 0.75rem;
+  }
+
+  .navLink {
+    font-size: 0.83rem;
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "fetchedAt": "2026-12-30T23:28:21.361Z",
+  "count": 58,
+  "currencies": [
+    {
+      "codigo": "USD",
+      "nombre": "Dolar Americano",
+      "valor": 1021.95
+    },
+    {
+      "codigo": "THB",
+      "nombre": "Baht tailandes",
+      "valor": 30.07
+    },
+    {
+      "codigo": "PAB",
+      "nombre": "Balboa panameno",
+      "valor": 1021.95
+    },
+    {
+      "codigo": "VEF",
+      "nombre": "Bolivar fuerte venezolano",
+      "valor": 1.08
+    },
+    {
+      "codigo": "BOB",
+      "nombre": "Boliviano",
+      "valor": 87.42
+    },
+    {
+      "codigo": "CRC",
+      "nombre": "Colon costarricense",
+      "valor": 2.29
+    },
+    {
+      "codigo": "CZK",
+      "nombre": "Corona Checa",
+      "valor": 44.35
+    },
+    {
+      "codigo": "DKK",
+      "nombre": "Corona Danesa",
+      "valor": 145.42
+    },
+    {
+      "codigo": "ISK",
+      "nombre": "Corona islandesa",
+      "valor": 8.05
+    },
+    {
+      "codigo": "NOK",
+      "nombre": "Corona noruega",
+      "valor": 102.16
+    },
+    {
+      "codigo": "SEK",
+      "nombre": "Corona sueca",
+      "valor": 96.8
+    },
+    {
+      "codigo": "DEG",
+      "nombre": "DEG",
+      "valor": 1357.17
+    },
+    {
+      "codigo": "AED",
+      "nombre": "Dirham de Emiratos Arabes Unidos",
+      "valor": 278.31
+    },
+    {
+      "codigo": "MAD",
+      "nombre": "Dirham Marroqui",
+      "valor": 99.37
+    },
+    {
+      "codigo": "AUD",
+      "nombre": "Dolar australiano",
+      "valor": 664.51
+    },
+    {
+      "codigo": "CAD",
+      "nombre": "Dolar canadiense",
+      "valor": 709.79
+    },
+    {
+      "codigo": "BMD",
+      "nombre": "Dolar de bermudas",
+      "valor": 1021.95
+    },
+    {
+      "codigo": "KYD",
+      "nombre": "Dolar de Islas Caiman",
+      "valor": 1246.28
+    },
+    {
+      "codigo": "BSD",
+      "nombre": "Dolar de las Bahamas",
+      "valor": 1021.95
+    },
+    {
+      "codigo": "FJD",
+      "nombre": "Dolar fiyiano",
+      "valor": 437.2
+    },
+    {
+      "codigo": "HKD",
+      "nombre": "Dolar hongkones",
+      "valor": 130.4
+    },
+    {
+      "codigo": "NZD",
+      "nombre": "Dolar neozelandes",
+      "valor": 548.02
+    },
+    {
+      "codigo": "SGD",
+      "nombre": "Dolar singapurense",
+      "valor": 785.51
+    },
+    {
+      "codigo": "TWD",
+      "nombre": "Dolar taiwanes",
+      "valor": 30.94
+    },
+    {
+      "codigo": "EUR",
+      "nombre": "Euro",
+      "valor": 1086.83
+    },
+    {
+      "codigo": "HUF",
+      "nombre": "Forint hungaro",
+      "valor": 2.98
+    },
+    {
+      "codigo": "XPF",
+      "nombre": "Franco de la Polinesia Francesa",
+      "valor": 9.18
+    },
+    {
+      "codigo": "CHF",
+      "nombre": "Franco suizo",
+      "valor": 1177.63
+    },
+    {
+      "codigo": "PYG",
+      "nombre": "Guarani paraguayo",
+      "valor": 0.16
+    },
+    {
+      "codigo": "UAH",
+      "nombre": "Hryvnia ucraniano",
+      "valor": 22.66
+    },
+    {
+      "codigo": "RON",
+      "nombre": "Leu rumano",
+      "valor": 203.28
+    },
+    {
+      "codigo": "EGP",
+      "nombre": "Libra egipcia",
+      "valor": 19.01
+    },
+    {
+      "codigo": "GBP",
+      "nombre": "Libra esterlina",
+      "valor": 1301.52
+    },
+    {
+      "codigo": "TRY",
+      "nombre": "Nueva lira turca",
+      "valor": 19.78
+    },
+    {
+      "codigo": "PEN",
+      "nombre": "Nuevo sol peruano",
+      "valor": 291.74
+    },
+    {
+      "codigo": "ARS",
+      "nombre": "Peso argentino",
+      "valor": 0.63
+    },
+    {
+      "codigo": "COP",
+      "nombre": "Peso colombiano",
+      "valor": 0.3
+    },
+    {
+      "codigo": "CUP",
+      "nombre": "Peso cubano",
+      "valor": 42.58
+    },
+    {
+      "codigo": "DOP",
+      "nombre": "Peso de Republica Dominicana",
+      "valor": 16.74
+    },
+    {
+      "codigo": "PHP",
+      "nombre": "Peso filipino",
+      "valor": 15.9
+    },
+    {
+      "codigo": "MXN",
+      "nombre": "Peso mexicano",
+      "valor": 51.34
+    },
+    {
+      "codigo": "UYU",
+      "nombre": "Peso uruguayo",
+      "valor": 24.69
+    },
+    {
+      "codigo": "GTQ",
+      "nombre": "Quetzal guatemalteco",
+      "valor": 133.41
+    },
+    {
+      "codigo": "ZAR",
+      "nombre": "Rand sudafricano",
+      "valor": 57.08
+    },
+    {
+      "codigo": "BRL",
+      "nombre": "Real brasileno",
+      "valor": 180.03
+    },
+    {
+      "codigo": "SAR",
+      "nombre": "Rial saudita",
+      "valor": 272.52
+    },
+    {
+      "codigo": "MYR",
+      "nombre": "Ringgit malasio",
+      "valor": 245.81
+    },
+    {
+      "codigo": "QAR",
+      "nombre": "Riyal Catari",
+      "valor": 280.37
+    },
+    {
+      "codigo": "RUB",
+      "nombre": "Rublo ruso",
+      "valor": 12.55
+    },
+    {
+      "codigo": "IDR",
+      "nombre": "Rupia de Indonesia",
+      "valor": 0.06
+    },
+    {
+      "codigo": "INR",
+      "nombre": "Rupia india",
+      "valor": 10.92
+    },
+    {
+      "codigo": "PKR",
+      "nombre": "Rupia pakistani",
+      "valor": 3.7
+    },
+    {
+      "codigo": "ILS",
+      "nombre": "Shekel israeli",
+      "valor": 308.15
+    },
+    {
+      "codigo": "KZT",
+      "nombre": "Tenge de Kazajstan",
+      "valor": 2.26
+    },
+    {
+      "codigo": "KRW",
+      "nombre": "Won coreano",
+      "valor": 0.77
+    },
+    {
+      "codigo": "JPY",
+      "nombre": "Yen",
+      "valor": 6.28
+    },
+    {
+      "codigo": "CNY",
+      "nombre": "Yuan",
+      "valor": 153.24
+    },
+    {
+      "codigo": "PLN",
+      "nombre": "Zloty polaco",
+      "valor": 245.17
+    }
+  ]
+}
